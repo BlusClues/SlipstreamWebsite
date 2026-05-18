@@ -1,3 +1,5 @@
-#layout-home {
+.content-section {
     position: relative;
+    min-height: 80vh;
+    border-bottom: black solid 1px;
 }
